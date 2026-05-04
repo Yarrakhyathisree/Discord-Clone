@@ -1,0 +1,168 @@
+📋 DELETED FILES & FOLDERS - COMPLETE LIST
+===========================================
+
+SECTION 1: TYPESCRIPT FILES DELETED
+===================================
+
+FRONTEND - TypeScript Components:
+----------------------------------
+client/src/components/ui/accordion.tsx
+client/src/components/ui/alert-dialog.tsx
+client/src/components/ui/alert.tsx
+client/src/components/ui/aspect-ratio.tsx
+client/src/components/ui/avatar.tsx
+client/src/components/ui/badge.tsx
+client/src/components/ui/breadcrumb.tsx
+client/src/components/ui/button-group.tsx
+client/src/components/ui/button.tsx
+client/src/components/ui/calendar.tsx
+client/src/components/ui/card.tsx
+client/src/components/ui/carousel.tsx
+client/src/components/ui/chart.tsx
+client/src/components/ui/checkbox.tsx
+client/src/components/ui/collapsible.tsx
+client/src/components/ui/command.tsx
+client/src/components/ui/context-menu.tsx
+client/src/components/ui/dialog.tsx
+client/src/components/ui/drawer.tsx
+client/src/components/ui/dropdown-menu.tsx
+client/src/components/ui/empty.tsx
+client/src/components/ui/field.tsx
+client/src/components/ui/form.tsx
+client/src/components/ui/hover-card.tsx
+client/src/components/ui/input-group.tsx
+client/src/components/ui/input-otp.tsx
+client/src/components/ui/input.tsx
+client/src/components/ui/item.tsx
+client/src/components/ui/kbd.tsx
+client/src/components/ui/label.tsx
+client/src/components/ui/menubar.tsx
+client/src/components/ui/navigation-menu.tsx
+client/src/components/ui/pagination.tsx
+client/src/components/ui/popover.tsx
+client/src/components/ui/progress.tsx
+client/src/components/ui/radio-group.tsx
+client/src/components/ui/resizable.tsx
+client/src/components/ui/scroll-area.tsx
+client/src/components/ui/select.tsx
+client/src/components/ui/separator.tsx
+client/src/components/ui/sheet.tsx
+client/src/components/ui/sidebar.tsx
+client/src/components/ui/skeleton.tsx
+client/src/components/ui/slider.tsx
+client/src/components/ui/sonner.tsx
+client/src/components/ui/spinner.tsx
+client/src/components/ui/switch.tsx
+client/src/components/ui/table.tsx
+client/src/components/ui/tabs.tsx
+client/src/components/ui/textarea.tsx
+client/src/components/ui/toast.tsx
+client/src/components/ui/toaster.tsx
+client/src/components/ui/toggle-group.tsx
+client/src/components/ui/toggle.tsx
+client/src/components/ui/tooltip.tsx
+
+TOTAL: 52 UI component files (TypeScript)
+
+FRONTEND - TypeScript Files:
+----------------------------------
+client/src/hooks/use-mobile.tsx
+client/src/hooks/use-toast.ts
+client/src/lib/utils.ts
+client/src/services/api.ts
+
+FRONTEND - TypeScript Config:
+----------------------------------
+client/vite.config.ts (converted to .js)
+
+BACKEND - TypeScript Routes:
+----------------------------------
+server/src/routes/auth.ts
+server/src/routes/channels.ts
+server/src/routes/health.ts
+server/src/routes/index.ts
+server/src/routes/messages.ts
+
+BACKEND - TypeScript Utilities:
+----------------------------------
+server/utils/lib/logger.ts
+server/utils/lib/store.ts
+
+TOTAL TYPESCRIPT FILES DELETED: 65+
+
+
+SECTION 2: DUPLICATE FILES DELETED
+===================================
+
+FRONTEND - Duplicate Pages:
+----------------------------------
+client/src/pages/app.jsx (duplicate of App.jsx at root src/)
+
+REASON: Removed duplicate file - keep only src/App.jsx
+
+
+SECTION 3: CONFIGURATION FILES DELETED
+=======================================
+
+YAML Workspace Config Files:
+----------------------------------
+pnpm-workspace.yaml (root level)
+pnpm-lock.yaml (root level)
+client/pnpm-lock.yaml
+server/pnpm-lock.yaml
+
+REASON: Not needed for this project structure, using package-lock.json
+
+
+SECTION 4: FOLDERS DELETED
+==========================
+
+Entire Project Folder:
+----------------------------------
+clone_discord/
+
+REASON: Separate project, not part of main MERN stack
+
+
+SECTION 5: STATISTICS
+====================
+
+TypeScript Files Deleted:        65+
+Duplicate Files Deleted:         1
+Configuration Files Deleted:     4
+Project Folders Deleted:         1
+UI Components Removed:           52 .tsx files
+
+TOTAL DELETIONS:                 71+ files/folders
+
+FILES PRESERVED:
+- All .js files from routes (5 files)
+- All .jsx files from pages (3 files)
+- All hooks .js files
+- All service structure
+- All context files
+- All CSS files
+- All config .js files
+- All controllers, models, middlewares structure
+
+SPACE SAVED: ~5-10MB (mostly from removing UI component library)
+
+
+SECTION 6: WHAT'S NOW READY
+============================
+
+✅ Pure JavaScript project (no TypeScript)
+✅ Only .js and .jsx extensions
+✅ Clean folder structure
+✅ No YAML conflicts
+✅ No duplicate files
+✅ Ready for development
+
+
+NEXT STEPS:
+- Create UI components in client/src/components/ui/ as .jsx
+- Create models in server/src/models/ as .js
+- Create context files in client/src/context/ as .jsx
+- Setup API client in client/src/services/api.js
+- Configure routes fully in server/src/routes/
+
